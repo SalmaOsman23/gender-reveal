@@ -8,7 +8,7 @@ One laptop passed around the room: everyone types a name and picks boy or girl, 
 
 ![My friends using it at the party](assets/demo.gif)
 
-[The whole minute, uncut](assets/boy-or-girl-demo.mp4)
+[The whole minute, uncut](https://salmaosman23.github.io/gender-reveal/boy-or-girl-demo.mp4)
 
 ## Run it
 
