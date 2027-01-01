@@ -10,4 +10,17 @@ One laptop passed around the room: everyone types a name and picks boy or girl, 
 
 [The whole minute, uncut](https://salmaosman23.github.io/gender-reveal/boy-or-girl-demo.mp4)
 
+## Run it locally
+
+```bash
+git clone https://github.com/SalmaOsman23/gender-reveal.git
+cd gender-reveal
+npm install
+npm run dev
+```
+
+It prints a local address such as http://localhost:5173 to open.
+
+Needs Node 20.19+ or 22.12+.
+
 React, TypeScript and Vite.
