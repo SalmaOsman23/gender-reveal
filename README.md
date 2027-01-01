@@ -1,6 +1,6 @@
-# Boy or Girl?
+# Gender reveal
 
-[See it live](https://salmaosman23.github.io/gender-reveal/)
+**[See it live: gender reveal](https://salmaosman23.github.io/gender-reveal/)**
 
 A small app I built for my friend's gender reveal, so we could all guess before she told us.
 
