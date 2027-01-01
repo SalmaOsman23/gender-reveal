@@ -1,5 +1,7 @@
 # Boy or Girl?
 
+[See it live](https://salmaosman23.github.io/gender-reveal/)
+
 A small app I built for my friend's gender reveal, so we could all guess before she told us.
 
 One laptop passed around the room: everyone types a name and picks boy or girl, then the mom sets the real answer and it goes off with confetti and sound.
