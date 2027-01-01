@@ -10,13 +10,4 @@ One laptop passed around the room: everyone types a name and picks boy or girl, 
 
 [The whole minute, uncut](https://salmaosman23.github.io/gender-reveal/boy-or-girl-demo.mp4)
 
-## Run it
-
-```bash
-npm install
-npm run dev
-```
-
-Open http://localhost:5173 and pass the laptop to the first guest.
-
 React, TypeScript and Vite.
